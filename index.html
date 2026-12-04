@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#103e35">
+<title>SmilePlus — Independent Dental Studio</title>
+<meta name="description" content="Explore SmilePlus, an independent dental studio concept. Discover treatments, meet the studio, and try a four-step demo booking.">
+<link rel="icon" href="./assets/mark.svg" type="image/svg+xml"><link rel="preload" as="image" href="./assets/hero.webp">
+<link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap navrow">
+<a class="logo" href="#top" aria-label="SmilePlus home"><img src="./assets/mark.svg" alt=""><span>SmilePlus</span></a>
+<nav id="nav" aria-label="Main navigation"><a href="#treatments">Treatments</a><a href="#studio">Our studio</a><a href="#stories">Patient stories</a><a href="#faq">FAQ</a></nav>
+<button class="pill navbook" data-book><i data-icon="calendar"></i>Book a visit</button><button class="menu iconbtn" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><i data-icon="menu"></i></button>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+<img class="heroimage" src="./assets/hero.webp" alt="A woman smiling in warm window light" fetchpriority="high"><div class="wrap herowrap">
+<div class="hero-copy"><div class="eyebrow light"><span class="line"></span> Independent dental studio</div>
+<h1 id="hero-title">A little calmer.<br><em>A lot brighter.</em></h1>
+<p>Thoughtful dentistry in Kyiv, with time to listen,<br class="wide"> space to breathe, and care built around you.</p>
+<div class="actions"><button class="pill mint" data-book><i data-icon="calendar"></i>Book a visit</button><a class="textlink" href="#treatments">Explore treatments</a></div></div>
+<div class="hero-foot"><span><i data-icon="pin"></i>Kyiv, Ukraine</span><a href="#treatments"><span class="scrollmouse"></span>Scroll to explore</a></div>
+</div></section>
+<div class="facts"><div class="wrap facts-inner"><div><i data-icon="clock"></i><span><strong>Studio hours</strong><small>Mon–Fri 09:00–20:00</small></span></div><div><i data-icon="sun"></i><span><strong>Weekend visits</strong><small>Sat–Sun 09:00–15:00</small></span></div><a href="#studio"><i data-icon="door"></i><span><strong>Your first visit</strong><small>Get to know the studio</small></span></a></div></div>
+<section id="treatments" class="section wrap"><div class="eyebrow"><span class="line"></span>Our treatments</div><div class="sectionintro"><h2>Care for <em>every smile.</em></h2><p>Start with what brings you in. Explore each visit, from what to expect to how long it takes.</p></div>
+<div class="treatment-grid" id="treatment-list"></div></section>
+<section id="studio" class="studio"><div class="wrap studio-grid"><figure class="studio-photo reveal"><img src="./assets/studio.webp" loading="lazy" alt="Daylight falling across the treatment chair in the studio"></figure>
+<div class="studio-copy reveal"><div class="eyebrow"><span class="line"></span>Our studio</div><h2>Come in.<br><em>Settle in.</em></h2><p>Your first visit starts with a conversation. Pull up a chair, tell us what brought you in, and take a look around before the exam begins.</p>
+<div class="studio-note"><i data-icon="chat"></i><span><strong>Time to talk</strong><small>Bring your questions. We leave room for them.</small></span></div>
+<div class="studio-note"><i data-icon="clipboard"></i><span><strong>A plan you can follow</strong><small>Walk through the next steps and costs together.</small></span></div>
+<button class="pill dark" data-book="first">Plan your first visit</button></div></div></section>
+<section id="stories" class="stories wrap section"><div class="story-panel reveal"><div class="story-top"><div class="eyebrow light"><span class="line"></span>Patient stories</div><span class="sample">Illustrative reviews</span></div><div class="quote-mark" aria-hidden="true">“</div><div id="review" aria-live="polite" aria-atomic="true"></div><div class="story-bottom"><div class="dots" id="review-dots"></div><div class="pager"><button class="iconbtn" id="prev-review" aria-label="Previous review">‹</button><button class="iconbtn" id="next-review" aria-label="Next review">›</button></div></div></div></section>
+<section id="faq" class="faq"><div class="wrap faq-grid"><div><div class="eyebrow"><span class="line"></span>Patient guide</div><h2>A few good <br><em>questions.</em></h2></div><div id="questions"></div></div></section>
+<section class="closing wrap"><div><div class="eyebrow"><span class="line"></span>Appointments</div><h2>Find your <em>next visit.</em></h2></div><button class="pill dark" data-book><i data-icon="calendar"></i>Book a visit</button></section>
+</main>
+<footer><div class="wrap foot-inner"><a class="logo" href="#top"><img src="./assets/mark.svg" alt="">SmilePlus</a><p>Dental studio concept by Denys Hurov.<br>Visits, fees and patient stories are illustrative.</p><a href="#top" class="backtop">Back to top</a></div></footer>
+<button class="pill dark mobilebook" data-book><i data-icon="calendar"></i>Book a visit</button>
+<dialog id="detail" aria-labelledby="detail-title"><div class="modal-head"><span class="eyebrow">Treatment guide</span><button class="iconbtn close" aria-label="Close treatment details">×</button></div><div id="detail-body"></div></dialog>
+<dialog id="booking" aria-labelledby="booking-title"><div class="modal-head"><span class="eyebrow">SmilePlus / Demo booking</span><button class="iconbtn close" aria-label="Close booking">×</button></div><div id="booking-body"></div></dialog>
+</body></html>
